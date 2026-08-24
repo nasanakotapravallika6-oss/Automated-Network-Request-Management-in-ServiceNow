@@ -114,8 +114,6 @@ If the request is rejected, an email notification is sent and the flow ends.
 * Workflow automation
 
 ## 🧪 Testing
-view demo
-https://dev404409.service-now.com/now/workflow-studio/builder%3Ftable%3Dsys_flow_context%26sysId%3D5e18ab0b82368f10a3c10053f8be0399%26
 
 
 The workflow should be tested using different scenarios:
@@ -149,8 +147,7 @@ Request → Approval → Rejected
 * Add reporting and analytics.
 
 ## 👨‍💻 Project
-view demo link:
-https://dev404409.service-now.com/sp?id=index
+
 
 **Project Name:** Network Request Management System
 
